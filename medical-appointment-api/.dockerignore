@@ -1,0 +1,14 @@
+.git
+.vscode
+bin
+obj
+.env
+.env.*
+*.zip
+appsettings.Development.json
+appsettings.Local.json
+secrets.json
+**/*.pfx
+**/*.p12
+**/*.pem
+**/*.key

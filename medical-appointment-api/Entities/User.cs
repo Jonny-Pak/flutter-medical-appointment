@@ -1,0 +1,21 @@
+namespace MedicalAppointment.API.Entities;
+public class User : BaseEntity
+{
+    public int Id { get; set; }
+    public string FullName { get; set; } = string.Empty;
+    public string? Email { get; set; }
+    public string? Phone { get; set; }
+    public string Password { get; set; } = string.Empty;
+    public string? AvatarUrl { get; set; }
+    public int RoleId { get; set; }
+
+    public string? GoogleId { get; set; }
+    public string? FacebookId { get; set; }
+    public string? ZaloId { get; set; }
+
+    public bool IsActive { get; set; } = true;
+
+    public Role Role { get; set; } = null!;
+    public ICollection<PatientProfile> PatientProfiles { get; set; } = [];
+    public ICollection<Order> Orders { get; set; } = [];
+}
